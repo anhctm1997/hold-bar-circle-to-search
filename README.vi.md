@@ -18,6 +18,8 @@ App dành cho máy không có sẵn thao tác này, ví dụ vivo bản nội đ
 
 ## Build và cài đặt
 
+Tải APK ở [bản phát hành mới nhất](https://github.com/anhctm1997/hold-bar-circle-to-search/releases/latest) và bỏ qua `./build.sh`, hoặc tự build. APK tự build có khóa ký khác, nên muốn cài đè lên bản phát hành thì phải gỡ bản cũ trước.
+
 ```bash
 ./build.sh        # lần đầu sẽ tạo khóa ký trong key/, hãy giữ lại để cập nhật về sau
 adb install out/cuchi.apk
@@ -82,3 +84,7 @@ Khi đó, app nào dùng dịch vụ giọng nói mặc định sẽ báo lỗi.
 [MiCTS](https://github.com/parallelcc/MiCTS) mở Circle to Search trên nhiều loại máy hơn, từ biểu tượng hoặc ô trong bảng kéo xuống.
 
 Dự án không liên kết với Google hay vivo. Circle to Search là tính năng của Google.
+
+## Giấy phép
+
+[MIT](LICENSE)

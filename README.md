@@ -16,6 +16,8 @@ It is meant for phones that ship without that gesture, such as China-ROM vivo ph
 
 ## Build and install
 
+Download the APK from the [latest release](https://github.com/anhctm1997/hold-bar-circle-to-search/releases/latest) and skip `./build.sh`, or build it yourself. An APK you build has a different signing key, so it cannot update the released one without uninstalling first.
+
 ```bash
 ./build.sh        # creates a signing key in key/ on the first run; keep it for updates
 adb install out/cuchi.apk
@@ -82,3 +84,7 @@ Apps that rely on the default speech service will get an error while this is set
 [MiCTS](https://github.com/parallelcc/MiCTS) triggers Circle to Search on many more devices, from an icon or a tile.
 
 Not affiliated with Google or vivo. Circle to Search is a Google feature.
+
+## License
+
+[MIT](LICENSE)
